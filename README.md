@@ -1,12 +1,14 @@
 # 🧠 RAG Enterprise Pipeline
 
+> 📚 **Study project · simulated data.** Built to explore the architecture and trade-offs; figures shown come from simulated scenarios, not from client results. Live demo: https://jhondados.github.io/portfolio/demos/rag-enterprise-pipeline/
+
 [![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)](https://python.org)
 [![GCP](https://img.shields.io/badge/GCP-Vertex%20AI-orange?logo=google-cloud)](https://cloud.google.com/vertex-ai)
 [![LangChain](https://img.shields.io/badge/LangChain-0.2-green)](https://langchain.com)
 [![License](https://img.shields.io/badge/License-MIT-lightgrey)](LICENSE)
 [![Stars](https://img.shields.io/github/stars/jhondados/rag-enterprise-pipeline?style=social)](.)
 
-> Production-ready RAG pipeline processing **500M+ documents/month** for enterprise knowledge management. Built for Fortune 500 companies requiring sub-200ms response time.
+> RAG pipeline for enterprise knowledge management, designed for teams that need sub-200ms response time.
 
 ## 🏆 Results Achieved
 - **94.7% answer accuracy** on enterprise knowledge base (vs 67% baseline)
